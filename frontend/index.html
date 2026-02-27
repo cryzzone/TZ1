@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Модуль расчёта показателей</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Модуль расчёта показателей</h1>
+            <p class="subtitle">Учебный программный модуль ПМ.01</p>
+        </header>
+
+        <main>
+            <div class="card">
+                <h2>Загрузка данных</h2>
+                
+                <div class="tabs">
+                    <button class="tab active" data-tab="file">Из файла</button>
+                    <button class="tab" data-tab="manual">Ручной ввод</button>
+                </div>
+
+                <div class="tab-content active" id="file-tab">
+                    <form id="file-form">
+                        <div class="form-group">
+                            <label for="file-input">Выберите файл (JSON или CSV):</label>
+                            <input type="file" id="file-input" accept=".json,.csv" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="field-input">Поле для расчётов:</label>
+                            <input type="text" id="field-input" value="value" required>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary">Рассчитать</button>
+                    </form>
+                </div>
+
+                <div class="tab-content" id="manual-tab">
+                    <form id="manual-form">
+                        <div class="form-group">
+                            <label for="manual-data">Данные (JSON формат):</label>
+                            <textarea id="manual-data" rows="8" placeholder='[{"value": 100}, {"value": 200}]' required></textarea>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="manual-field">Поле для расчётов:</label>
+                            <input type="text" id="manual-field" value="value" required>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary">Рассчитать</button>
+                    </form>
+                </div>
+            </div>
+
+            <div id="results" class="card hidden">
+                <h2>Результаты расчётов</h2>
+                <div id="results-content"></div>
+            </div>
+
+            <div id="error" class="card error hidden">
+                <h2>Ошибка</h2>
+                <p id="error-message"></p>
+            </div>
+        </main>
+
+        <footer>
+            <p>Разработано в рамках ПМ.01 «Разработка модулей программного обеспечения»</p>
+        </footer>
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>

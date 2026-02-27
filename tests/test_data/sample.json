@@ -1,0 +1,22 @@
+[
+  {
+    "value": 100,
+    "name": "Продажи январь",
+    "category": "revenue"
+  },
+  {
+    "value": 150,
+    "name": "Продажи февраль",
+    "category": "revenue"
+  },
+  {
+    "value": 200,
+    "name": "Продажи март",
+    "category": "revenue"
+  },
+  {
+    "value": 175,
+    "name": "Продажи апрель",
+    "category": "revenue"
+  }
+]

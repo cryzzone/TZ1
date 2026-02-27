@@ -1,0 +1,92 @@
+[
+  {
+    "value": 149270,
+    "employee_id": "EMP001",
+    "position": "Программист",
+    "department": "IT"
+  },
+  {
+    "value": 111617,
+    "employee_id": "EMP002",
+    "position": "Программист",
+    "department": "IT"
+  },
+  {
+    "value": 103049,
+    "employee_id": "EMP003",
+    "position": "Программист",
+    "department": "IT"
+  },
+  {
+    "value": 119413,
+    "employee_id": "EMP004",
+    "position": "Дизайнер",
+    "department": "IT"
+  },
+  {
+    "value": 85711,
+    "employee_id": "EMP005",
+    "position": "Дизайнер",
+    "department": "IT"
+  },
+  {
+    "value": 117741,
+    "employee_id": "EMP006",
+    "position": "Дизайнер",
+    "department": "IT"
+  },
+  {
+    "value": 65561,
+    "employee_id": "EMP007",
+    "position": "Менеджер",
+    "department": "IT"
+  },
+  {
+    "value": 66590,
+    "employee_id": "EMP008",
+    "position": "Менеджер",
+    "department": "IT"
+  },
+  {
+    "value": 82509,
+    "employee_id": "EMP009",
+    "position": "Менеджер",
+    "department": "IT"
+  },
+  {
+    "value": 101655,
+    "employee_id": "EMP010",
+    "position": "Аналитик",
+    "department": "IT"
+  },
+  {
+    "value": 74145,
+    "employee_id": "EMP011",
+    "position": "Аналитик",
+    "department": "IT"
+  },
+  {
+    "value": 81438,
+    "employee_id": "EMP012",
+    "position": "Аналитик",
+    "department": "IT"
+  },
+  {
+    "value": 71178,
+    "employee_id": "EMP013",
+    "position": "Тестировщик",
+    "department": "IT"
+  },
+  {
+    "value": 102905,
+    "employee_id": "EMP014",
+    "position": "Тестировщик",
+    "department": "IT"
+  },
+  {
+    "value": 74519,
+    "employee_id": "EMP015",
+    "position": "Тестировщик",
+    "department": "IT"
+  }
+]
